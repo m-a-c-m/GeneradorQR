@@ -48,11 +48,11 @@ NEXT_PUBLIC_SITE_URL=https://qr.miguelacm.es
 
 ```html
 <iframe
-  src="https://qr.miguelacm.es"
+  src="https://miguelacm.es/embed/qr-generator"
   width="100%"
-  height="700"
+  height="600"
   style="border:none;border-radius:12px;"
-  title="Generador QR Gratis — miguelacm.es"
+  title="Generador QR — miguelacm.es"
   loading="lazy"
 ></iframe>
 ```
