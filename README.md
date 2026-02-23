@@ -60,7 +60,7 @@ NEXT_PUBLIC_SITE_URL=https://qr.miguelacm.es
 ### Link with attribution (recommended for backlink)
 
 ```html
-<a href="https://qr.miguelacm.es" target="_blank" rel="noopener">
+<a href="https://miguelacm.es/tools/qr-generator" target="_blank" rel="noopener">
   Generador QR gratis por MACM
 </a>
 ```
